@@ -1,0 +1,8 @@
+.env
+node_modules
+universe_360
+# Ignore environment file variants
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
